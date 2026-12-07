@@ -1,0 +1,12 @@
+Feature,SHAP Importance
+num__Age,0.85625404
+num__NumOfProducts,0.77045685
+num__IsActiveMember,0.4101104
+cat__Gender_Male,0.25306636
+cat__Geography_Germany,0.22290929
+num__Balance,0.21530338
+num__EstimatedSalary,0.12197725
+num__CreditScore,0.10242564
+num__HasCrCard,0.037043244
+num__Tenure,0.03567324
+cat__Geography_Spain,0.014737724
